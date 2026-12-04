@@ -1,7 +1,7 @@
 # 領域共備GO Gemini 技能（domain-meeting-go-skill）
 
 把「[領域共備GO](https://cagoooo.github.io/domain-meeting-go/)」教師社群會議紀錄網站的產出流程，改寫成 Gemini 技能（SKILL.md）。
-老師用**自己的 Gemini 帳號額度**產生照片描述與會議總結，不受原網站每個帳號每天 5 份的限制；再用免費排版工具匯出和原網站一模一樣的 Word／PDF。
+老師用**自己的 Gemini 帳號額度**產生照片描述與會議總結，不受原網站每個帳號每天 3 份的限制；再用免費排版工具匯出和原網站一模一樣的 Word／PDF。
 
 🌐 網站：https://cagoooo.github.io/domain-meeting-go-skill/
 
