@@ -3,6 +3,7 @@ import skillText from '../skill/SKILL.md?raw';
 import refTypes from '../skill/references/meeting-types.md?raw';
 import refPhoto from '../skill/references/photo-description.md?raw';
 import refFormat from '../skill/references/report-format.md?raw';
+import {initUpdateNotify} from './update-notify';
 import {MEETING_TYPES, buildDocx, normalizeDate, parsePack, pdfTitle, printableHtml, type ReportData, type ReportPhoto} from './report';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -329,3 +330,6 @@ $<HTMLButtonElement>('copySkillBtn').addEventListener('click', async () => {
     copyStatus.textContent = '瀏覽器不允許自動複製，請按「看 SKILL.md 原文」手動全選複製。';
   }
 });
+
+
+initUpdateNotify();

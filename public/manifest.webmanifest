@@ -1,0 +1,16 @@
+{
+  "name": "領域共備GO Gemini 技能",
+  "short_name": "共備GO技能",
+  "description": "教師社群會議紀錄用自己的 Gemini 額度產生，免費匯出和原網站一模一樣的 Word／PDF。",
+  "lang": "zh-Hant-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f1e6",
+  "theme_color": "#6b1d2a",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

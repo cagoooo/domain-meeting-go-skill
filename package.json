@@ -1,7 +1,7 @@
 {
   "name": "domain-meeting-go-skill",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "zip": "node scripts/zip-skill.mjs",
@@ -16,5 +16,6 @@
     "fflate": "^0.8.2",
     "typescript": "^5.6.0",
     "vite": "^6.0.0"
-  }
+  },
+  "releaseNotes": "新圖示與分享預覽圖、新版本更新通知、手機與平板版面優化"
 }

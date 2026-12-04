@@ -20,6 +20,12 @@
 
 > 依 Google 官方說明，技能目前開放給 18 歲以上的個人 Google 帳號；學校帳號之後才開放。
 
+## 圖示、分享預覽與更新通知
+
+- 圖示來源 `public/favicon.svg`；改完執行 `python scripts/make-brand.py` 重新產生 favicon 全套與 `og.png`（需要 Playwright、Pillow）
+- `public/sw.js` 的 `__BUILD_VERSION__` 在建置時填入「版本-commit」，並輸出 `version.json`；網站發布新版時會跳出下方浮動通知，按「立刻更新」載入最新版
+- 發布新版：改 `package.json` 的 `version` 與 `releaseNotes`（通知上會顯示這段說明）再推送
+
 ## 開發
 
 ```bash
